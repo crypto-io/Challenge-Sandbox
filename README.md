@@ -1,6 +1,5 @@
-## Everything you need will be provided in the files.
-## Good Luck and Have Fun :)
+## Everything you need will be provided in the files. Good Luck and Have Fun :)
 
 
 
-Flag Format => CTF(flag}
+Flag Format => CTF{flag}
